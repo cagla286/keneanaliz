@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Kene Analiz uygulaması için destek, sık sorulan sorular ve iletişim bilgileri."
+    >
+    <title>Kene Analiz Destek</title>
+    <style>
+      :root {
+        --green: #2e7d46;
+        --dark-green: #123c22;
+        --pale-green: #eaf4e8;
+        --cream: #fafbf7;
+        --surface: #ffffff;
+        --ink: #17231b;
+        --muted: #657268;
+        --line: #dfe8df;
+        --warning: #8a4d12;
+        --warning-bg: #fff6e6;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--cream);
+        color: var(--ink);
+        line-height: 1.6;
+      }
+
+      a {
+        color: var(--green);
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      .page {
+        width: min(960px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 32px 0 48px;
+      }
+
+      .hero {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        gap: 20px;
+        align-items: center;
+        padding: 28px 0 22px;
+      }
+
+      .logo {
+        width: 88px;
+        height: 88px;
+        border-radius: 22px;
+        box-shadow: 0 12px 28px rgba(18, 60, 34, 0.14);
+      }
+
+      h1,
+      h2,
+      h3,
+      p {
+        margin-top: 0;
+      }
+
+      h1 {
+        margin-bottom: 6px;
+        color: var(--dark-green);
+        font-size: clamp(2rem, 6vw, 3.75rem);
+        line-height: 1.05;
+      }
+
+      h2 {
+        margin-bottom: 14px;
+        color: var(--dark-green);
+        font-size: 1.35rem;
+      }
+
+      h3 {
+        margin-bottom: 8px;
+        color: var(--dark-green);
+        font-size: 1rem;
+      }
+
+      .lead {
+        max-width: 680px;
+        margin-bottom: 0;
+        color: var(--muted);
+        font-size: 1.08rem;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+        margin-top: 18px;
+      }
+
+      .section,
+      .notice {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--surface);
+        padding: 22px;
+      }
+
+      .notice {
+        border-color: #f3d6a7;
+        background: var(--warning-bg);
+        color: var(--warning);
+      }
+
+      .notice strong {
+        color: #6d3d0f;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 18px;
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: 10px 16px;
+        border-radius: 8px;
+        background: var(--green);
+        color: #ffffff;
+        font-weight: 800;
+      }
+
+      .button.secondary {
+        border: 1px solid var(--line);
+        background: var(--surface);
+        color: var(--dark-green);
+      }
+
+      .list {
+        display: grid;
+        gap: 12px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .item {
+        padding: 14px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: #fbfdfb;
+      }
+
+      .item p {
+        margin-bottom: 0;
+        color: var(--muted);
+      }
+
+      footer {
+        margin-top: 24px;
+        color: var(--muted);
+        font-size: 0.92rem;
+        text-align: center;
+      }
+
+      @media (max-width: 720px) {
+        .page {
+          width: min(100% - 24px, 960px);
+          padding-top: 20px;
+        }
+
+        .hero,
+        .grid {
+          grid-template-columns: 1fr;
+        }
+
+        .logo {
+          width: 76px;
+          height: 76px;
+        }
+
+        .section,
+        .notice {
+          padding: 18px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <img
+          class="logo"
+          src="assets/branding/app_icon_1024.png"
+          alt="Kene Analiz uygulama ikonu"
+        >
+        <div>
+          <h1>Kene Analiz Destek</h1>
+          <p class="lead">
+            Kamera veya galeriden alınan fotoğraflarla kene benzerliği tahmini yapan
+            Kene Analiz uygulaması için yardım ve iletişim bilgileri.
+          </p>
+        </div>
+      </header>
+
+      <section class="notice" aria-label="Tıbbi uyarı">
+        <p>
+          <strong>Önemli:</strong> Kene Analiz tıbbi teşhis aracı değildir. Uygulama
+          yalnızca görsel benzerlik tahmini üretir. Kene ısırığı, cilt reaksiyonu,
+          enfeksiyon belirtisi veya sağlık riski şüphesinde bir sağlık kuruluşuna
+          başvurun.
+        </p>
+      </section>
+
+      <div class="grid">
+        <section class="section">
+          <h2>Destek Al</h2>
+          <p>
+            Hata bildirimi, öneri veya kullanım soruları için GitHub üzerinden destek
+            kaydı oluşturabilirsiniz. Mümkünse cihaz modeli, işletim sistemi sürümü ve
+            sorunu yaşadığınız adımı ekleyin.
+          </p>
+          <div class="actions">
+            <a class="button" href="https://github.com/kullanici-adi/kene_tespit/issues">
+              Destek Kaydı Aç
+            </a>
+            <a class="button secondary" href="mailto:destek@example.com?subject=Kene%20Analiz%20Destek">
+              E-posta Gönder
+            </a>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Quick Support</h2>
+          <p>
+            Kene Analiz estimates visual similarity from photos. It is not a medical
+            diagnosis tool. For bug reports or app questions, please open a GitHub issue
+            or contact support by email.
+          </p>
+          <div class="actions">
+            <a class="button" href="https://github.com/kullanici-adi/kene_tespit/issues">
+              Open Support Issue
+            </a>
+          </div>
+        </section>
+      </div>
+
+      <section class="section" style="margin-top: 16px;">
+        <h2>Sık Sorulan Sorular</h2>
+        <ul class="list">
+          <li class="item">
+            <h3>Uygulama kesin teşhis verir mi?</h3>
+            <p>
+              Hayır. Sonuçlar fotoğraf üzerinden üretilen tahminlerdir ve profesyonel
+              tıbbi değerlendirme yerine geçmez.
+            </p>
+          </li>
+          <li class="item">
+            <h3>Fotoğraf analizi için internet gerekir mi?</h3>
+            <p>
+              Model cihaz üzerinde çalışacak şekilde tasarlanmıştır. Uygulamanın bazı
+              mağaza, reklam veya sistem servisleri internet bağlantısından etkilenebilir.
+            </p>
+          </li>
+          <li class="item">
+            <h3>Yanlış veya beklenmeyen sonuç alırsam ne yapmalıyım?</h3>
+            <p>
+              Daha net, iyi ışık alan ve nesnenin odakta olduğu bir fotoğrafla tekrar
+              deneyin. Sağlık riski olabileceğini düşünüyorsanız uygulama sonucunu
+              beklemeden uzman desteği alın.
+            </p>
+          </li>
+          <li class="item">
+            <h3>Kamera veya galeri iznini nasıl değiştiririm?</h3>
+            <p>
+              Cihazınızın sistem ayarlarında Kene Analiz uygulamasını bulun ve kamera
+              ya da fotoğraf erişimi izinlerini güncelleyin.
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <footer>
+        <p>Kene Analiz - Support page for app store and user assistance.</p>
+      </footer>
+    </main>
+  </body>
+</html>
